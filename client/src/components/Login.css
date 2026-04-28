@@ -1,0 +1,59 @@
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.login-card {
+  background: white;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 280px;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.login-card h1 {
+  margin: 0 0 16px;
+  text-align: center;
+  letter-spacing: 1px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #111;
+}
+
+.login-card label {
+  font-size: 0.95rem;
+  color: #111;
+  margin-top: 10px;
+}
+
+.login-card input {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 4px;
+  background: #ebebeb;
+  color: #111;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.login-card button {
+  margin-top: 18px;
+  align-self: center;
+  border: none;
+  background: #d4d4d4;
+  color: #111;
+  padding: 8px 28px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-card button:hover {
+  background: #bebebe;
+}

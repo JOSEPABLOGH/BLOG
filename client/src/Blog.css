@@ -1,0 +1,136 @@
+body {
+  background: white;
+  font-family: 'Courier New', Courier, monospace;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+  letter-spacing: 10px;
+  margin: 40px 0;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.post-info {
+  background: rgb(223, 223, 223);
+  padding: 15px;
+}
+
+.post-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.date {
+  text-align: right;
+  font-size: 14px;
+}
+
+.post h2 {
+  letter-spacing: 5px;
+}
+
+.post img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  background: rgb(245, 245, 245);
+}
+
+.search-box{
+  display:flex;
+  align-items:center;
+  justify-content: center;
+  gap:15px;
+  margin:20px 0;
+}
+
+.search-box label{
+  font-weight:bold;
+}
+
+.search-box input{
+  padding:8px;
+  width:250px;
+  background: rgb(245, 245, 245);
+  border:1px solid #ccc;
+  color: black;
+  font-family: 'Courier New', Courier, monospace;
+  border-radius:4px;
+}
+
+.detail-container {
+  width: min(800px, 90%);
+  margin: 120px auto 40px;
+  padding: 24px;
+  background: rgb(245, 245, 245);
+  border: 1px solid #d9d9d9;
+}
+
+.detail-image {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  background: white;
+}
+
+.detail-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.author-link {
+  color: black;
+  text-decoration: underline;
+}
+
+.detail-text {
+  text-align: left;
+  line-height: 1.7;
+}
+
+.author-card {
+  text-align: left;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .posts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .posts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box input {
+    width: 100%;
+    max-width: 320px;
+  }
+}
